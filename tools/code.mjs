@@ -85,7 +85,7 @@ try {
   // Tell the agent the real size of a local model's window, so it trims the conversation before the model overflows.
   const entryFor = m => {
     const e = { id: m.id, name: `${m.id} (${m.provider})`, envKey: 'OPENAI_API_KEY', baseUrl: `${core}/v1` };
-    if (m.upstream === 'ollama') e.generationConfig = { timeout: 300000, contextWindowSize: /-32k$/.test(m.id) ? 32768 : 8192 };
+    if (m.upstream === 'ollama') e.generationConfig = { timeout: 300000, contextWindowSize: (k => (k ? Number(k[1]) * 1024 : 8192))(/-(\d{1,3})k$/.exec(m.id)) };
     return e;
   };
   const list = (capable.length ? capable : usable).map(entryFor);

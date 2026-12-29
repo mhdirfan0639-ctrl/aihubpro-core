@@ -1394,6 +1394,23 @@
         "requestsPerDay": null,
         "note": "No daily cap. Reads pictures: photos, scans, screenshots. Pictures are only ever read on this PC."
       }
+    },
+    {
+      "id": "gemma4:12b-32k",
+      "provider": "local",
+      "upstream": "ollama",
+      "status": "verified_free",
+      "evidence": "Runs on this PC through Ollama (7.5 GB download). Tested on 2026-12-29: answered a short question at 71 tokens per second, 100% on the graphics card, 1.4 GB in memory, with a 32768-token context window. No provider, no account, no network.",
+      "verifiedOn": "2026-12-29",
+      "tested": true,
+      "toolCalls": {
+        "ok": true,
+        "on": "2026-12-29"
+      },
+      "limits": {
+        "requestsPerDay": null,
+        "note": "No daily cap. Context window 32768 tokens."
+      }
     }
   ],
   "recheckNote": "Set to 36500 days (no practical expiry) on 2026-11-20 at the owner's request: a monthly renewal was not workable. The protection that remains is that none of the provider accounts has a payment method. If one is ever added, run tools/renew.mjs and answer n for that provider."
