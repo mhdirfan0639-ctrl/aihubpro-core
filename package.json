@@ -1,0 +1,13 @@
+{
+  "name": "aihubpro-core",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "AIHubPro core: FREE_ONLY policy layer and usage ledger in front of a local LLM gateway.",
+  "engines": { "node": ">=22.0.0" },
+  "scripts": {
+    "setup": "node src/setup.mjs",
+    "start": "node src/index.mjs",
+    "test": "node --test \"test/*.test.mjs\""
+  }
+}

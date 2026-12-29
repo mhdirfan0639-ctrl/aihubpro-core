@@ -1,0 +1,81 @@
+{
+  "note": "Provider notes for the usage page and for tools\\discover.mjs. Allowances are what the provider publishes or what was observed; they are estimates until confirmed in the provider's own console (tools\\limits.mjs). Checked 2026-11-18.",
+  "connected": {
+    "google": {
+      "allowance": "Per model, per day: about 20 requests on Gemini Flash models, 500 on Flash Lite, 14,400 on Gemma 4.",
+      "monthlyTokens": null
+    },
+    "groq": {
+      "allowance": "Per model: about 1,000 requests and 200,000 tokens a day.",
+      "monthlyTokens": null
+    },
+    "cloudflare": {
+      "allowance": "10,000 Neurons a day, shared by all models (roughly 100,000 to 500,000 tokens a day, depending on the model).",
+      "monthlyTokens": null
+    },
+    "nvidia": {
+      "allowance": "About 40 requests a minute, shared by all models. No published daily or monthly figure.",
+      "monthlyTokens": null
+    },
+    "openrouter": {
+      "allowance": "50 requests a day, shared by all free models.",
+      "monthlyTokens": null
+    },
+    "zhipu": {
+      "allowance": "Z.ai: three free Flash models; one request at a time; no published daily or monthly figure.",
+      "monthlyTokens": null
+    },
+    "web search": {
+      "allowance": "Tavily free plan: 1,000 search credits a month.",
+      "monthlyTokens": null
+    },
+    "this PC": {
+      "allowance": "No limit: runs on this PC.",
+      "monthlyTokens": null
+    }
+  },
+  "candidates": [
+    {
+      "provider": "Cohere",
+      "gatewayPlatform": "cohere",
+      "adds": "Command A and Command R models",
+      "allowance": "Trial key: 1,000 calls a month",
+      "signup": "No card reported.",
+      "caution": "Trial keys are meant for evaluation; check the terms before business use. Low value."
+    }
+  ],
+  "avoid": [
+    {
+      "provider": "Mistral",
+      "why": "On 2026-11-18 the console said the Free plan must be upgraded before API keys work. Dropped by the owner."
+    },
+    {
+      "provider": "Cerebras",
+      "why": "Now a one-time 5 dollar credit, not a recurring free allowance."
+    },
+    {
+      "provider": "SambaNova",
+      "why": "Free tier retired."
+    },
+    {
+      "provider": "GitHub Models",
+      "why": "Service retired on 30 July 2026."
+    },
+    {
+      "provider": "IBM watsonx / Aion Labs / Scaleway",
+      "why": "Too small to justify another account (300k tokens a month; 20k tokens a day; 1 million tokens once)."
+    },
+    {
+      "provider": "Chinese-site platforms (AMD Radeon China, ModelScope, Volcengine, Qianfan)",
+      "why": "Need a China-site account or real-name verification."
+    },
+    {
+      "provider": "Relay gateways (Kilo, NavyAI, xKiro, LLM7, Routeway and similar)",
+      "why": "Unknown operators; some log prompts for training."
+    },
+    {
+      "provider": "OmniRoute",
+      "why": "Rotates accounts and disguises traffic to get round provider limits: against the project rules."
+    }
+  ]
+}

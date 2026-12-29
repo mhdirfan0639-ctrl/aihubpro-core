@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "@napi-rs/canvas": "^1.1.1",
+    "unpdf": "^2.2.1"
+  }
+}

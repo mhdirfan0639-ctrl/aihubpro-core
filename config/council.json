@@ -1,0 +1,15 @@
+{
+  "note": "Ask three and Night Shift: which approved models answer a question together. 'members' is tried in order and the first three usable models from three DIFFERENT providers are used, so one provider's outage or limit cannot take out the whole panel. 'judge' merges their answers; the first usable one is used. 'single' is the order tried when fewer than two members are available. Nothing here can make an unapproved model usable: the core still decides, and a model close to its daily limit is skipped.",
+  "members": [
+    "nvidia/nemotron-3-ultra-550b-a55b",
+    "gemma-4-31b-it",
+    "@cf/qwen/qwen3.8-27b",
+    "glm-4.7-flash",
+    "qwen/qwen3.8-27b",
+    "gemini-3.8-flash",
+    "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "nvidia/nemotron-3.5-lightning:free"
+  ],
+  "judge": ["openai/gpt-oss-120b", "nvidia/nemotron-3-ultra-550b-a55b", "@cf/openai/gpt-oss-120b"],
+  "single": ["openai/gpt-oss-120b", "nvidia/nemotron-3-ultra-550b-a55b", "@cf/openai/gpt-oss-120b", "gemma-4-31b-it"]
+}

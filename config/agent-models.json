@@ -1,0 +1,9 @@
+{
+  "note": "Which approved model each part of the coding agent uses in team mode (node tools\\code.mjs <folder> --team). Each list is tried in order; the first model that is approved, in date and has passed the tool-calling test is used. If none qualifies, that part uses the main model. Nothing here can make an unapproved model usable: the core still decides.",
+  "main": ["openai/gpt-oss-120b", "nvidia/nemotron-3-ultra-550b-a55b", "@cf/openai/gpt-oss-120b"],
+  "helpers": {
+    "planner": ["nvidia/nemotron-3-ultra-550b-a55b", "openai/gpt-oss-120b", "@cf/openai/gpt-oss-120b"],
+    "code-reviewer": ["poolside/laguna-xs-2.1", "nvidia/nemotron-3-ultra-550b-a55b", "@cf/openai/gpt-oss-120b"],
+    "test-writer": ["openai/gpt-oss-20b", "nvidia/nemotron-3.5-lightning-30b-a3b", "nvidia/openai/gpt-oss-20b"]
+  }
+}

@@ -1,0 +1,22 @@
+# Installed packages and logs
+node_modules/
+*.log
+
+# Nothing below belongs in the repository. These live outside core\ already; the lines are a second lock
+# in case a copy is ever dropped in here by mistake.
+secrets/
+data/
+backups/
+reports/
+media/
+audio/
+*.env
+*.db
+*.db-wal
+*.db-shm
+*.jsonl
+*.aihubpro-locked
+*.gguf
+*.safetensors
+*.onnx
+*.bin

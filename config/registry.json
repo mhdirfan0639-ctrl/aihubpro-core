@@ -1,0 +1,1400 @@
+{
+  "recheckDays": 36500,
+  "notes": "Only models with status verified_free and an unexpired verifiedOn date can be called. Edit by hand; the core reads this file at start.",
+  "models": [
+    {
+      "id": "gemini-3-flash-preview",
+      "provider": "google",
+      "upstream": "gateway",
+      "gatewayModel": "gemini-3-flash-preview",
+      "routedVia": "google/gemini-3-flash-preview",
+      "status": "verified_free",
+      "evidence": "Google AI Studio API Keys page shows the owner's project with Billing Tier 'Free tier' (no billing account). Successful request through the gateway on 2026-11-13. Owner re-confirmed on 2026-11-19 that the account has no payment method and no purchased credit.",
+      "verifiedOn": "2026-11-19",
+      "tested": true,
+      "limits": {
+        "requestsPerMinute": 10,
+        "requestsPerDay": 20,
+        "source": "gateway catalogue, read 2026-11-15; not confirmed in the provider console"
+      }
+    },
+    {
+      "id": "gemini-3.5-flash",
+      "provider": "google",
+      "upstream": "gateway",
+      "gatewayModel": "gemini-3.5-flash",
+      "routedVia": "google/gemini-3.5-flash",
+      "status": "verified_free",
+      "evidence": "Same Google project, Billing Tier 'Free tier' (no billing account), checked 2026-11-13. Not yet called. Answered a test request through the gateway, served by google, on 2026-11-15. Owner re-confirmed on 2026-11-19 that the account has no payment method and no purchased credit.",
+      "verifiedOn": "2026-11-19",
+      "tested": true,
+      "limits": {
+        "requestsPerMinute": 10,
+        "requestsPerDay": 20,
+        "source": "gateway catalogue, read 2026-11-15; not confirmed in the provider console"
+      }
+    },
+    {
+      "id": "gemini-3.1-flash-lite-preview",
+      "provider": "google",
+      "upstream": "gateway",
+      "gatewayModel": "gemini-3.1-flash-lite-preview",
+      "routedVia": "google/gemini-3.1-flash-lite-preview",
+      "status": "verified_free",
+      "evidence": "Same Google project, Billing Tier 'Free tier' (no billing account), checked 2026-11-13. Not yet called. Answered a test request through the gateway, served by google, on 2026-11-15. Owner re-confirmed on 2026-11-19 that the account has no payment method and no purchased credit.",
+      "verifiedOn": "2026-11-19",
+      "tested": true,
+      "limits": {
+        "requestsPerMinute": 15,
+        "requestsPerDay": 20,
+        "source": "gateway catalogue, read 2026-11-15; not confirmed in the provider console"
+      }
+    },
+    {
+      "id": "gemini-2.5-flash",
+      "provider": "google",
+      "upstream": "gateway",
+      "gatewayModel": "gemini-2.5-flash",
+      "routedVia": "google/gemini-2.5-flash",
+      "status": "unknown",
+      "evidence": "Same Google project, Billing Tier 'Free tier' (no billing account), checked 2026-11-13. Not yet called.",
+      "verifiedOn": "2026-11-13",
+      "tested": false,
+      "limits": {
+        "requestsPerMinute": 10,
+        "requestsPerDay": 20,
+        "source": "gateway catalogue, read 2026-11-15; not confirmed in the provider console"
+      },
+      "note": "Google answered 404 on 2026-11-15 and again on 2026-11-18: no longer available on this account. Withdrawn by the provider. Not offered. Refused."
+    },
+    {
+      "id": "gemini-2.5-flash-lite",
+      "provider": "google",
+      "upstream": "gateway",
+      "gatewayModel": "gemini-2.5-flash-lite",
+      "routedVia": "google/gemini-2.5-flash-lite",
+      "status": "unknown",
+      "evidence": "Same Google project, Billing Tier 'Free tier' (no billing account), checked 2026-11-13. Not yet called.",
+      "verifiedOn": "2026-11-13",
+      "tested": false,
+      "limits": {
+        "requestsPerMinute": 15,
+        "requestsPerDay": 20,
+        "source": "gateway catalogue, read 2026-11-15; not confirmed in the provider console"
+      },
+      "note": "Google answered 404 on 2026-11-15 and again on 2026-11-18: no longer available on this account. Withdrawn by the provider. Not offered. Refused."
+    },
+    {
+      "id": "gemma-4-31b-it",
+      "provider": "google",
+      "upstream": "gateway",
+      "gatewayModel": "gemma-4-31b-it",
+      "routedVia": "google/gemma-4-31b-it",
+      "status": "verified_free",
+      "evidence": "Google AI Studio API Keys page shows the owner's project with Billing Tier 'Free tier' (no billing account). Successful request through the gateway on 2026-11-13. Answered a test request through the gateway, served by google, on 2026-11-15. Same account and free terms as gemini-3.1-flash-lite. This model answered through the gateway on 2026-11-18 after an earlier failed test. Owner re-confirmed on 2026-11-19 that the account has no payment method and no purchased credit.",
+      "verifiedOn": "2026-11-19",
+      "tested": true,
+      "limits": {
+        "requestsPerMinute": 15,
+        "requestsPerDay": 1000,
+        "source": "gateway catalogue, read 2026-11-15; not confirmed in the provider console"
+      },
+      "note": "Approved on 2026-11-18 by tools/recheck.mjs. Earlier: Google answered 503 (high demand) on three separate days: 2026-11-15, 2026-11-16 and 2026-11-18. It has never answered on this account. Refused until it passes "
+    },
+    {
+      "id": "gemma-4-26b-a4b-it",
+      "provider": "google",
+      "upstream": "gateway",
+      "gatewayModel": "gemma-4-26b-a4b-it",
+      "routedVia": "google/gemma-4-26b-a4b-it",
+      "status": "verified_free",
+      "evidence": "Same Google project, Billing Tier 'Free tier' (no billing account), checked 2026-11-13. Not yet called. Owner re-confirmed on 2026-11-19 that the account has no payment method and no purchased credit.",
+      "verifiedOn": "2026-11-19",
+      "tested": false,
+      "limits": {
+        "requestsPerMinute": 15,
+        "requestsPerDay": 1000,
+        "source": "gateway catalogue, read 2026-11-15; not confirmed in the provider console"
+      },
+      "note": "On 2026-11-15 the gateway served this name from Cloudflare, an approved route, because it treats both copies as one model."
+    },
+    {
+      "id": "openai/gpt-oss-120b",
+      "provider": "groq",
+      "upstream": "gateway",
+      "gatewayModel": "openai/gpt-oss-120b",
+      "routedVia": "groq/openai/gpt-oss-120b",
+      "status": "verified_free",
+      "evidence": "Groq account created by the owner on 2026-11-15 with no payment method attached; Groq states its Free tier needs no credit card and is capped by rate limits. Key accepted by the gateway (healthy) on 2026-11-15. Answered a test request through the gateway on 2026-11-15. Owner re-confirmed on 2026-11-19 that the account has no payment method and no purchased credit.",
+      "verifiedOn": "2026-11-19",
+      "tested": true,
+      "limits": {
+        "requestsPerMinute": 30,
+        "requestsPerDay": 1000,
+        "source": "gateway catalogue, read 2026-11-15; not confirmed in the provider console"
+      },
+      "toolCalls": {
+        "ok": true,
+        "on": "2026-11-19"
+      }
+    },
+    {
+      "id": "openai/gpt-oss-20b",
+      "provider": "groq",
+      "upstream": "gateway",
+      "gatewayModel": "openai/gpt-oss-20b",
+      "routedVia": "groq/openai/gpt-oss-20b",
+      "status": "verified_free",
+      "evidence": "Groq account created by the owner on 2026-11-15 with no payment method attached; Groq states its Free tier needs no credit card and is capped by rate limits. Key accepted by the gateway (healthy) on 2026-11-15. Answered a test request through the gateway on 2026-11-15. Owner re-confirmed on 2026-11-19 that the account has no payment method and no purchased credit.",
+      "verifiedOn": "2026-11-19",
+      "tested": true,
+      "limits": {
+        "requestsPerMinute": 30,
+        "requestsPerDay": 1000,
+        "source": "gateway catalogue, read 2026-11-15; not confirmed in the provider console"
+      },
+      "note": "On 2026-11-15 the gateway served this name from Cloudflare, an approved route, because it treats the Groq, Cloudflare and NVIDIA copies as one model.",
+      "toolCalls": {
+        "ok": true,
+        "on": "2026-11-19"
+      }
+    },
+    {
+      "id": "openai/gpt-oss-safeguard-20b",
+      "provider": "groq",
+      "upstream": "gateway",
+      "gatewayModel": "openai/gpt-oss-safeguard-20b",
+      "routedVia": "groq/openai/gpt-oss-safeguard-20b",
+      "status": "verified_free",
+      "evidence": "Groq account created by the owner on 2026-11-15 with no payment method attached; Groq states its Free tier needs no credit card and is capped by rate limits. Key accepted by the gateway (healthy) on 2026-11-15. Answered a test request through the gateway on 2026-11-15. Owner re-confirmed on 2026-11-19 that the account has no payment method and no purchased credit.",
+      "verifiedOn": "2026-11-19",
+      "tested": true,
+      "limits": {
+        "requestsPerMinute": 30,
+        "requestsPerDay": 1000,
+        "source": "gateway catalogue, read 2026-11-15; not confirmed in the provider console"
+      },
+      "toolCalls": {
+        "ok": true,
+        "on": "2026-11-19"
+      }
+    },
+    {
+      "id": "deepseek-coder:6.7b",
+      "provider": "local",
+      "upstream": "ollama",
+      "status": "verified_free",
+      "evidence": "Runs on this PC through Ollama 0.40.16. On 2026-11-15 \"ollama ps\" showed 100% GPU (Radeon RX 9060 XT), 68 tokens per second. No provider, no account, no network. Runs on this PC; renewed on 2026-11-19.",
+      "verifiedOn": "2026-11-19",
+      "tested": true,
+      "limits": {
+        "requestsPerDay": null,
+        "note": "No daily cap. Context window 4096 tokens at Ollama defaults. Old, small model: fine for short code questions, weak for long or complex work."
+      }
+    },
+    {
+      "id": "gpt-oss:20b",
+      "provider": "local",
+      "upstream": "ollama",
+      "status": "verified_free",
+      "evidence": "Runs on this PC through Ollama 0.40.16 (13 GB download, checksum verified). On 2026-11-15 \"ollama ps\" showed 100% GPU (Radeon RX 9060 XT), 12 GB in memory, 64 tokens per second. No provider, no account, no network. Runs on this PC; renewed on 2026-11-19.",
+      "verifiedOn": "2026-11-19",
+      "tested": true,
+      "limits": {
+        "requestsPerDay": null,
+        "note": "No daily cap. Context window 4096 tokens at Ollama defaults. Reasons before answering, so replies use more tokens than their visible length."
+      }
+    },
+    {
+      "id": "gpt-oss:20b-32k",
+      "provider": "local",
+      "upstream": "ollama",
+      "status": "verified_free",
+      "evidence": "Local variant of gpt-oss:20b on this PC with a 32768-token context window (same weights, created with \"ollama create\"; \"ollama show\" lists num_ctx 32768, Apache 2.0 licence, tools capability). On 2026-11-15, from a cold start through the core, \"ollama ps\" showed gpt-oss:20b-32k at CONTEXT 32768, 100% GPU, 12 GB. No provider, no account, no network. Runs on this PC; renewed on 2026-11-19.",
+      "verifiedOn": "2026-11-19",
+      "tested": true,
+      "limits": {
+        "requestsPerDay": null,
+        "note": "No daily cap. Context window 32768 tokens. Memory use with the window actually full has not been measured yet."
+      },
+      "default": true,
+      "toolCalls": {
+        "ok": true,
+        "on": "2026-11-19"
+      }
+    },
+    {
+      "id": "@cf/deepseek-ai/deepseek-r1-distill-qwen-32b",
+      "provider": "cloudflare",
+      "upstream": "gateway",
+      "gatewayModel": "@cf/deepseek-ai/deepseek-r1-distill-qwen-32b",
+      "routedVia": "cloudflare/@cf/deepseek-ai/deepseek-r1-distill-qwen-32b",
+      "status": "unknown",
+      "verifiedOn": "2026-11-15",
+      "evidence": "Cloudflare account created by the owner on 2026-11-15 with no payment method attached; Cloudflare's Workers AI pricing page gives every account 10,000 Neurons per day at no charge and says more requires the Workers Paid plan, so a Workers Free account cannot be billed. Key accepted by the gateway (healthy) on 2026-11-15.",
+      "limits": {
+        "neuronsPerDay": 10000,
+        "shared": true,
+        "source": "Cloudflare Workers AI pricing page, read 2026-11-15; one allowance shared by all Cloudflare models; not confirmed in the provider console"
+      },
+      "note": "Re-checked on 2026-11-18: 502 upstream_failed: empty completion from DeepSeek R1 Distill Qwen 32B (CF). Refused until re-checked."
+    },
+    {
+      "id": "@cf/google/gemma-4-26b-a4b-it",
+      "provider": "cloudflare",
+      "upstream": "gateway",
+      "gatewayModel": "@cf/google/gemma-4-26b-a4b-it",
+      "routedVia": "cloudflare/@cf/google/gemma-4-26b-a4b-it",
+      "status": "verified_free",
+      "verifiedOn": "2026-11-19",
+      "evidence": "Cloudflare account created by the owner on 2026-11-15 with no payment method attached; Cloudflare's Workers AI pricing page gives every account 10,000 Neurons per day at no charge and says more requires the Workers Paid plan, so a Workers Free account cannot be billed. Key accepted by the gateway (healthy) on 2026-11-15. Answered a test request through the gateway, served by Cloudflare, on 2026-11-15. Owner re-confirmed on 2026-11-19 that the account has no payment method and no purchased credit.",
+      "limits": {
+        "neuronsPerDay": 10000,
+        "shared": true,
+        "source": "Cloudflare Workers AI pricing page, read 2026-11-15; one allowance shared by all Cloudflare models; not confirmed in the provider console"
+      },
+      "tested": true,
+      "toolCalls": {
+        "ok": false,
+        "on": "2026-11-19"
+      }
+    },
+    {
+      "id": "@cf/ibm-granite/granite-4.0-h-micro",
+      "provider": "cloudflare",
+      "upstream": "gateway",
+      "gatewayModel": "@cf/ibm-granite/granite-4.0-h-micro",
+      "routedVia": "cloudflare/@cf/ibm-granite/granite-4.0-h-micro",
+      "status": "verified_free",
+      "verifiedOn": "2026-11-19",
+      "evidence": "Cloudflare account created by the owner on 2026-11-15 with no payment method attached; Cloudflare's Workers AI pricing page gives every account 10,000 Neurons per day at no charge and says more requires the Workers Paid plan, so a Workers Free account cannot be billed. Key accepted by the gateway (healthy) on 2026-11-15. Answered a test request through the gateway, served by Cloudflare, on 2026-11-15. Owner re-confirmed on 2026-11-19 that the account has no payment method and no purchased credit.",
+      "limits": {
+        "neuronsPerDay": 10000,
+        "shared": true,
+        "source": "Cloudflare Workers AI pricing page, read 2026-11-15; one allowance shared by all Cloudflare models; not confirmed in the provider console"
+      },
+      "tested": true,
+      "toolCalls": {
+        "ok": false,
+        "on": "2026-11-19"
+      }
+    },
+    {
+      "id": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "provider": "cloudflare",
+      "upstream": "gateway",
+      "gatewayModel": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "routedVia": "cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "status": "verified_free",
+      "verifiedOn": "2026-11-19",
+      "evidence": "Cloudflare account created by the owner on 2026-11-15 with no payment method attached; Cloudflare's Workers AI pricing page gives every account 10,000 Neurons per day at no charge and says more requires the Workers Paid plan, so a Workers Free account cannot be billed. Key accepted by the gateway (healthy) on 2026-11-15. Answered a test request through the gateway, served by Cloudflare, on 2026-11-15. Owner re-confirmed on 2026-11-19 that the account has no payment method and no purchased credit.",
+      "limits": {
+        "neuronsPerDay": 10000,
+        "shared": true,
+        "source": "Cloudflare Workers AI pricing page, read 2026-11-15; one allowance shared by all Cloudflare models; not confirmed in the provider console"
+      },
+      "tested": true,
+      "toolCalls": {
+        "ok": true,
+        "on": "2026-11-19"
+      }
+    },
+    {
+      "id": "@cf/meta/llama-4-scout-17b-16e-instruct",
+      "provider": "cloudflare",
+      "upstream": "gateway",
+      "gatewayModel": "@cf/meta/llama-4-scout-17b-16e-instruct",
+      "routedVia": "cloudflare/@cf/meta/llama-4-scout-17b-16e-instruct",
+      "status": "verified_free",
+      "verifiedOn": "2026-11-19",
+      "evidence": "Cloudflare account created by the owner on 2026-11-15 with no payment method attached; Cloudflare's Workers AI pricing page gives every account 10,000 Neurons per day at no charge and says more requires the Workers Paid plan, so a Workers Free account cannot be billed. Key accepted by the gateway (healthy) on 2026-11-15. Answered a test request through the gateway, served by Cloudflare, on 2026-11-15. Owner re-confirmed on 2026-11-19 that the account has no payment method and no purchased credit.",
+      "limits": {
+        "neuronsPerDay": 10000,
+        "shared": true,
+        "source": "Cloudflare Workers AI pricing page, read 2026-11-15; one allowance shared by all Cloudflare models; not confirmed in the provider console"
+      },
+      "tested": true,
+      "toolCalls": {
+        "ok": true,
+        "on": "2026-11-19"
+      }
+    },
+    {
+      "id": "@cf/nvidia/nemotron-3-120b-a12b",
+      "provider": "cloudflare",
+      "upstream": "gateway",
+      "gatewayModel": "@cf/nvidia/nemotron-3-120b-a12b",
+      "routedVia": "cloudflare/@cf/nvidia/nemotron-3-120b-a12b",
+      "status": "verified_free",
+      "verifiedOn": "2026-11-19",
+      "evidence": "Cloudflare account created by the owner on 2026-11-15 with no payment method attached; Cloudflare's Workers AI pricing page gives every account 10,000 Neurons per day at no charge and says more requires the Workers Paid plan, so a Workers Free account cannot be billed. Key accepted by the gateway (healthy) on 2026-11-15. Answered a test request through the gateway, served by Cloudflare, on 2026-11-15. Owner re-confirmed on 2026-11-19 that the account has no payment method and no purchased credit.",
+      "limits": {
+        "neuronsPerDay": 10000,
+        "shared": true,
+        "source": "Cloudflare Workers AI pricing page, read 2026-11-15; one allowance shared by all Cloudflare models; not confirmed in the provider console"
+      },
+      "tested": true,
+      "toolCalls": {
+        "ok": false,
+        "on": "2026-11-19"
+      }
+    },
+    {
+      "id": "@cf/openai/gpt-oss-120b",
+      "provider": "cloudflare",
+      "upstream": "gateway",
+      "gatewayModel": "@cf/openai/gpt-oss-120b",
+      "routedVia": "cloudflare/@cf/openai/gpt-oss-120b",
+      "status": "verified_free",
+      "verifiedOn": "2026-11-19",
+      "evidence": "Cloudflare account created by the owner on 2026-11-15 with no payment method attached; Cloudflare's Workers AI pricing page gives every account 10,000 Neurons per day at no charge and says more requires the Workers Paid plan, so a Workers Free account cannot be billed. Key accepted by the gateway (healthy) on 2026-11-15. Owner re-confirmed on 2026-11-19 that the account has no payment method and no purchased credit.",
+      "limits": {
+        "neuronsPerDay": 10000,
+        "shared": true,
+        "source": "Cloudflare Workers AI pricing page, read 2026-11-15; one allowance shared by all Cloudflare models; not confirmed in the provider console"
+      },
+      "note": "On 2026-11-15 the gateway served this name from Groq (groq/openai/gpt-oss-120b), because it treats both as one model. The Cloudflare route itself is untested. Kept approved so that a switch from Groq to Cloudflare for this model is not treated as a violation.",
+      "toolCalls": {
+        "ok": true,
+        "on": "2026-11-19"
+      }
+    },
+    {
+      "id": "@cf/qwen/qwen3-30b-a3b-fp8",
+      "provider": "cloudflare",
+      "upstream": "gateway",
+      "gatewayModel": "@cf/qwen/qwen3-30b-a3b-fp8",
+      "routedVia": "cloudflare/@cf/qwen/qwen3-30b-a3b-fp8",
+      "status": "verified_free",
+      "verifiedOn": "2026-11-19",
+      "evidence": "Cloudflare account created by the owner on 2026-11-15 with no payment method attached; Cloudflare's Workers AI pricing page gives every account 10,000 Neurons per day at no charge and says more requires the Workers Paid plan, so a Workers Free account cannot be billed. Key accepted by the gateway (healthy) on 2026-11-15. Answered a test request through the gateway, served by Cloudflare, on 2026-11-15. Owner re-confirmed on 2026-11-19 that the account has no payment method and no purchased credit.",
+      "limits": {
+        "neuronsPerDay": 10000,
+        "shared": true,
+        "source": "Cloudflare Workers AI pricing page, read 2026-11-15; one allowance shared by all Cloudflare models; not confirmed in the provider console"
+      },
+      "tested": true,
+      "toolCalls": {
+        "ok": true,
+        "on": "2026-11-19"
+      }
+    },
+    {
+      "id": "@cf/zai-org/glm-4.7-flash",
+      "provider": "cloudflare",
+      "upstream": "gateway",
+      "gatewayModel": "@cf/zai-org/glm-4.7-flash",
+      "routedVia": "cloudflare/@cf/zai-org/glm-4.7-flash",
+      "status": "verified_free",
+      "verifiedOn": "2026-11-19",
+      "evidence": "Cloudflare account created by the owner on 2026-11-15 with no payment method attached; Cloudflare's Workers AI pricing page gives every account 10,000 Neurons per day at no charge and says more requires the Workers Paid plan, so a Workers Free account cannot be billed. Key accepted by the gateway (healthy) on 2026-11-15. Answered a test request through the gateway, served by Cloudflare, on 2026-11-15. Owner re-confirmed on 2026-11-19 that the account has no payment method and no purchased credit.",
+      "limits": {
+        "neuronsPerDay": 10000,
+        "shared": true,
+        "source": "Cloudflare Workers AI pricing page, read 2026-11-15; one allowance shared by all Cloudflare models; not confirmed in the provider console"
+      },
+      "tested": true,
+      "toolCalls": {
+        "ok": true,
+        "on": "2026-11-19"
+      }
+    },
+    {
+      "id": "google/diffusiongemma-26b-a4b-it",
+      "provider": "nvidia",
+      "upstream": "gateway",
+      "gatewayModel": "google/diffusiongemma-26b-a4b-it",
+      "routedVia": "nvidia/google/diffusiongemma-26b-a4b-it",
+      "status": "unknown",
+      "verifiedOn": "2026-11-15",
+      "evidence": "NVIDIA account created by the owner on 2026-11-15 through the free NVIDIA Developer Program at build.nvidia.com, which is described as needing no card and is rate-limited (about 40 requests a minute). NVIDIA describes the access as trial use. Owner confirmed on 2026-11-15 that no card or payment detail was asked for.",
+      "limits": {
+        "requestsPerMinute": 40,
+        "source": "third-party reports of the NVIDIA free tier, read 2026-11-15; daily or credit cap unknown; not confirmed in the provider console"
+      },
+      "note": "NVIDIA answered 410 on 2026-11-15 and again on 2026-11-18: the model has reached its end of life. Withdrawn by the provider. Not offered. Refused."
+    },
+    {
+      "id": "meta/llama-3.2-90b-vision-instruct",
+      "provider": "nvidia",
+      "upstream": "gateway",
+      "gatewayModel": "meta/llama-3.2-90b-vision-instruct",
+      "routedVia": "nvidia/meta/llama-3.2-90b-vision-instruct",
+      "status": "unknown",
+      "verifiedOn": "2026-11-15",
+      "evidence": "NVIDIA account created by the owner on 2026-11-15 through the free NVIDIA Developer Program at build.nvidia.com, which is described as needing no card and is rate-limited (about 40 requests a minute). NVIDIA describes the access as trial use. Owner confirmed on 2026-11-15 that no card or payment detail was asked for.",
+      "limits": {
+        "requestsPerMinute": 40,
+        "source": "third-party reports of the NVIDIA free tier, read 2026-11-15; daily or credit cap unknown; not confirmed in the provider console"
+      },
+      "note": "NVIDIA answered 410 on 2026-11-18: the model has reached its end of life. Withdrawn by the provider. Not offered. Refused."
+    },
+    {
+      "id": "meta/muse-glimmer-30b",
+      "provider": "nvidia",
+      "upstream": "gateway",
+      "gatewayModel": "meta/muse-glimmer-30b",
+      "routedVia": "nvidia/meta/muse-glimmer-30b",
+      "status": "verified_free",
+      "verifiedOn": "2026-11-19",
+      "evidence": "NVIDIA account created by the owner on 2026-11-15 through the free NVIDIA Developer Program at build.nvidia.com, which is described as needing no card and is rate-limited (about 40 requests a minute). NVIDIA describes the access as trial use. Owner confirmed on 2026-11-15 that no card or payment detail was asked for. Answered a test request through the gateway, served by NVIDIA, on 2026-11-15. Same account and free terms as nvidia/nemotron-3-nano-omni-30b-a3b-reasoning. This model answered through the gateway on 2026-11-18 after an earlier failed test. Owner re-confirmed on 2026-11-19 that the account has no payment method and no purchased credit.",
+      "limits": {
+        "requestsPerMinute": 40,
+        "source": "third-party reports of the NVIDIA free tier, read 2026-11-15; daily or credit cap unknown; not confirmed in the provider console"
+      },
+      "note": "Approved on 2026-11-18 by tools/recheck.mjs. Earlier: Timed out with no answer on 2026-11-15. Refused until re-checked.",
+      "tested": true,
+      "toolCalls": {
+        "ok": true,
+        "on": "2026-11-19"
+      }
+    },
+    {
+      "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+      "provider": "nvidia",
+      "upstream": "gateway",
+      "gatewayModel": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+      "routedVia": "nvidia/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+      "status": "verified_free",
+      "verifiedOn": "2026-11-19",
+      "evidence": "NVIDIA account created by the owner on 2026-11-15 through the free NVIDIA Developer Program at build.nvidia.com, which is described as needing no card and is rate-limited (about 40 requests a minute). NVIDIA describes the access as trial use. Owner confirmed on 2026-11-15 that no card or payment detail was asked for. Answered a test request through the gateway, served by NVIDIA, on 2026-11-15. Owner re-confirmed on 2026-11-19 that the account has no payment method and no purchased credit.",
+      "limits": {
+        "requestsPerMinute": 40,
+        "source": "third-party reports of the NVIDIA free tier, read 2026-11-15; daily or credit cap unknown; not confirmed in the provider console"
+      },
+      "tested": true,
+      "toolCalls": {
+        "ok": false,
+        "on": "2026-11-19"
+      }
+    },
+    {
+      "id": "nvidia/nemotron-3-super-120b-a12b",
+      "provider": "nvidia",
+      "upstream": "gateway",
+      "gatewayModel": "nvidia/nemotron-3-super-120b-a12b",
+      "routedVia": "nvidia/nvidia/nemotron-3-super-120b-a12b",
+      "status": "unknown",
+      "verifiedOn": "2026-11-15",
+      "evidence": "NVIDIA account created by the owner on 2026-11-15 through the free NVIDIA Developer Program at build.nvidia.com, which is described as needing no card and is rate-limited (about 40 requests a minute). NVIDIA describes the access as trial use. Owner confirmed on 2026-11-15 that no card or payment detail was asked for.",
+      "limits": {
+        "requestsPerMinute": 40,
+        "source": "third-party reports of the NVIDIA free tier, read 2026-11-15; daily or credit cap unknown; not confirmed in the provider console"
+      },
+      "note": "NVIDIA answered 404 on 2026-11-15 and 410 on 2026-11-18: the model has been withdrawn. Withdrawn by the provider. Not offered. Refused."
+    },
+    {
+      "id": "nvidia/nemotron-3-ultra-550b-a55b",
+      "provider": "nvidia",
+      "upstream": "gateway",
+      "gatewayModel": "nvidia/nemotron-3-ultra-550b-a55b",
+      "routedVia": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+      "status": "verified_free",
+      "verifiedOn": "2026-11-19",
+      "evidence": "NVIDIA account created by the owner on 2026-11-15 through the free NVIDIA Developer Program at build.nvidia.com, which is described as needing no card and is rate-limited (about 40 requests a minute). NVIDIA describes the access as trial use. Owner confirmed on 2026-11-15 that no card or payment detail was asked for. Answered a test request through the gateway, served by NVIDIA, on 2026-11-15. Owner re-confirmed on 2026-11-19 that the account has no payment method and no purchased credit.",
+      "limits": {
+        "requestsPerMinute": 40,
+        "source": "third-party reports of the NVIDIA free tier, read 2026-11-15; daily or credit cap unknown; not confirmed in the provider console"
+      },
+      "tested": true,
+      "toolCalls": {
+        "ok": true,
+        "on": "2026-11-19"
+      }
+    },
+    {
+      "id": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "provider": "nvidia",
+      "upstream": "gateway",
+      "gatewayModel": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "routedVia": "nvidia/nvidia/nemotron-3.5-lightning-30b-a3b",
+      "status": "verified_free",
+      "verifiedOn": "2026-11-19",
+      "evidence": "NVIDIA account created by the owner on 2026-11-15 through the free NVIDIA Developer Program at build.nvidia.com, which is described as needing no card and is rate-limited (about 40 requests a minute). NVIDIA describes the access as trial use. Owner confirmed on 2026-11-15 that no card or payment detail was asked for. Answered a test request through the gateway, served by NVIDIA, on 2026-11-15. Owner re-confirmed on 2026-11-19 that the account has no payment method and no purchased credit.",
+      "limits": {
+        "requestsPerMinute": 40,
+        "source": "third-party reports of the NVIDIA free tier, read 2026-11-15; daily or credit cap unknown; not confirmed in the provider console"
+      },
+      "tested": true,
+      "toolCalls": {
+        "ok": true,
+        "on": "2026-11-19"
+      }
+    },
+    {
+      "id": "nvidia/openai/gpt-oss-20b",
+      "provider": "nvidia",
+      "upstream": "gateway",
+      "gatewayModel": "openai/gpt-oss-20b",
+      "routedVia": "nvidia/openai/gpt-oss-20b",
+      "status": "verified_free",
+      "verifiedOn": "2026-11-19",
+      "evidence": "NVIDIA account created by the owner on 2026-11-15 through the free NVIDIA Developer Program at build.nvidia.com, which is described as needing no card and is rate-limited (about 40 requests a minute). NVIDIA describes the access as trial use. Owner confirmed on 2026-11-15 that no card or payment detail was asked for. Owner re-confirmed on 2026-11-19 that the account has no payment method and no purchased credit.",
+      "limits": {
+        "requestsPerMinute": 40,
+        "source": "third-party reports of the NVIDIA free tier, read 2026-11-15; daily or credit cap unknown; not confirmed in the provider console"
+      },
+      "note": "On 2026-11-15 the gateway served this name from Groq (groq/openai/gpt-oss-20b), because it treats both as one model. The NVIDIA route itself is untested. Kept approved so that a switch from Groq to NVIDIA for this model is not treated as a violation.",
+      "toolCalls": {
+        "ok": true,
+        "on": "2026-11-19"
+      }
+    },
+    {
+      "id": "poolside/laguna-xs-2.1",
+      "provider": "nvidia",
+      "upstream": "gateway",
+      "gatewayModel": "poolside/laguna-xs-2.1",
+      "routedVia": "nvidia/poolside/laguna-xs-2.1",
+      "status": "verified_free",
+      "verifiedOn": "2026-11-19",
+      "evidence": "NVIDIA account created by the owner on 2026-11-15 through the free NVIDIA Developer Program at build.nvidia.com, which is described as needing no card and is rate-limited (about 40 requests a minute). NVIDIA describes the access as trial use. Owner confirmed on 2026-11-15 that no card or payment detail was asked for. Answered a test request through the gateway, served by NVIDIA, on 2026-11-15. Owner re-confirmed on 2026-11-19 that the account has no payment method and no purchased credit.",
+      "limits": {
+        "requestsPerMinute": 40,
+        "source": "third-party reports of the NVIDIA free tier, read 2026-11-15; daily or credit cap unknown; not confirmed in the provider console"
+      },
+      "tested": true,
+      "toolCalls": {
+        "ok": true,
+        "on": "2026-11-19"
+      }
+    },
+    {
+      "id": "stepfun-ai/step-5-preview",
+      "provider": "nvidia",
+      "upstream": "gateway",
+      "gatewayModel": "stepfun-ai/step-5-preview",
+      "routedVia": "nvidia/stepfun-ai/step-5-preview",
+      "status": "verified_free",
+      "verifiedOn": "2026-11-19",
+      "evidence": "NVIDIA account created by the owner on 2026-11-15 through the free NVIDIA Developer Program at build.nvidia.com, which is described as needing no card and is rate-limited (about 40 requests a minute). NVIDIA describes the access as trial use. Owner confirmed on 2026-11-15 that no card or payment detail was asked for. Answered a test request through the gateway, served by NVIDIA, on 2026-11-15. Same account and free terms as nvidia/nemotron-3-nano-omni-30b-a3b-reasoning. This model answered through the gateway on 2026-11-18 after an earlier failed test. Same account and free terms as meta/muse-glimmer-30b. This model answered through the gateway on 2026-11-18 after an earlier failed test. Owner re-confirmed on 2026-11-19 that the account has no payment method and no purchased credit.",
+      "limits": {
+        "requestsPerMinute": 40,
+        "source": "third-party reports of the NVIDIA free tier, read 2026-11-15; daily or credit cap unknown; not confirmed in the provider console"
+      },
+      "note": "Approved on 2026-11-18 by tools/recheck.mjs. Earlier: Timed out with no answer on 2026-11-15. Refused until re-checked.",
+      "tested": true,
+      "toolCalls": {
+        "ok": false,
+        "on": "2026-11-19"
+      }
+    },
+    {
+      "id": "z-ai/glm-5.3-flash",
+      "provider": "nvidia",
+      "upstream": "gateway",
+      "gatewayModel": "z-ai/glm-5.3-flash",
+      "routedVia": "nvidia/z-ai/glm-5.3-flash",
+      "status": "unknown",
+      "verifiedOn": "2026-11-15",
+      "evidence": "NVIDIA account created by the owner on 2026-11-15 through the free NVIDIA Developer Program at build.nvidia.com, which is described as needing no card and is rate-limited (about 40 requests a minute). NVIDIA describes the access as trial use. Owner confirmed on 2026-11-15 that no card or payment detail was asked for.",
+      "limits": {
+        "requestsPerMinute": 40,
+        "source": "third-party reports of the NVIDIA free tier, read 2026-11-15; daily or credit cap unknown; not confirmed in the provider console"
+      },
+      "note": "Re-checked on 2026-11-18: unreachable timed out after 90 seconds. Refused until re-checked."
+    },
+    {
+      "id": "google/gemma-4-31b-it",
+      "provider": "nvidia",
+      "upstream": "gateway",
+      "gatewayModel": "google/gemma-4-31b-it",
+      "routedVia": "nvidia/google/gemma-4-31b-it",
+      "status": "unknown",
+      "verifiedOn": "2026-11-15",
+      "evidence": "NVIDIA account created by the owner on 2026-11-15 through the free NVIDIA Developer Program at build.nvidia.com, which is described as needing no card and is rate-limited (about 40 requests a minute). NVIDIA describes the access as trial use. Owner confirmed on 2026-11-15 that no card or payment detail was asked for.",
+      "limits": {
+        "requestsPerMinute": 40,
+        "source": "third-party reports of the NVIDIA free tier, read 2026-11-15; daily or credit cap unknown; not confirmed in the provider console"
+      },
+      "note": "Switched off in the gateway catalogue as delivered. Not offered. Refused."
+    },
+    {
+      "id": "nvidia/ising-calibration-1.5-31b",
+      "provider": "nvidia",
+      "upstream": "gateway",
+      "gatewayModel": "nvidia/ising-calibration-1.5-31b",
+      "routedVia": "nvidia/nvidia/ising-calibration-1.5-31b",
+      "status": "unknown",
+      "verifiedOn": "2026-11-15",
+      "evidence": "NVIDIA account created by the owner on 2026-11-15 through the free NVIDIA Developer Program at build.nvidia.com, which is described as needing no card and is rate-limited (about 40 requests a minute). NVIDIA describes the access as trial use. Owner confirmed on 2026-11-15 that no card or payment detail was asked for.",
+      "limits": {
+        "requestsPerMinute": 40,
+        "source": "third-party reports of the NVIDIA free tier, read 2026-11-15; daily or credit cap unknown; not confirmed in the provider console"
+      },
+      "note": "Not a general chat model. Not offered. Refused."
+    },
+    {
+      "id": "nvidia/llama-3.1-nemoguard-8b-content-safety",
+      "provider": "nvidia",
+      "upstream": "gateway",
+      "gatewayModel": "nvidia/llama-3.1-nemoguard-8b-content-safety",
+      "routedVia": "nvidia/nvidia/llama-3.1-nemoguard-8b-content-safety",
+      "status": "unknown",
+      "verifiedOn": "2026-11-15",
+      "evidence": "NVIDIA account created by the owner on 2026-11-15 through the free NVIDIA Developer Program at build.nvidia.com, which is described as needing no card and is rate-limited (about 40 requests a minute). NVIDIA describes the access as trial use. Owner confirmed on 2026-11-15 that no card or payment detail was asked for.",
+      "limits": {
+        "requestsPerMinute": 40,
+        "source": "third-party reports of the NVIDIA free tier, read 2026-11-15; daily or credit cap unknown; not confirmed in the provider console"
+      },
+      "note": "Safety filter, not a chat model. Not offered. Refused."
+    },
+    {
+      "id": "nvidia/llama-3.1-nemoguard-8b-topic-control",
+      "provider": "nvidia",
+      "upstream": "gateway",
+      "gatewayModel": "nvidia/llama-3.1-nemoguard-8b-topic-control",
+      "routedVia": "nvidia/nvidia/llama-3.1-nemoguard-8b-topic-control",
+      "status": "unknown",
+      "verifiedOn": "2026-11-15",
+      "evidence": "NVIDIA account created by the owner on 2026-11-15 through the free NVIDIA Developer Program at build.nvidia.com, which is described as needing no card and is rate-limited (about 40 requests a minute). NVIDIA describes the access as trial use. Owner confirmed on 2026-11-15 that no card or payment detail was asked for.",
+      "limits": {
+        "requestsPerMinute": 40,
+        "source": "third-party reports of the NVIDIA free tier, read 2026-11-15; daily or credit cap unknown; not confirmed in the provider console"
+      },
+      "note": "Safety filter, not a chat model. Not offered. Refused."
+    },
+    {
+      "id": "nvidia/llama-3.1-nemotron-safety-guard-8b-v3",
+      "provider": "nvidia",
+      "upstream": "gateway",
+      "gatewayModel": "nvidia/llama-3.1-nemotron-safety-guard-8b-v3",
+      "routedVia": "nvidia/nvidia/llama-3.1-nemotron-safety-guard-8b-v3",
+      "status": "unknown",
+      "verifiedOn": "2026-11-15",
+      "evidence": "NVIDIA account created by the owner on 2026-11-15 through the free NVIDIA Developer Program at build.nvidia.com, which is described as needing no card and is rate-limited (about 40 requests a minute). NVIDIA describes the access as trial use. Owner confirmed on 2026-11-15 that no card or payment detail was asked for.",
+      "limits": {
+        "requestsPerMinute": 40,
+        "source": "third-party reports of the NVIDIA free tier, read 2026-11-15; daily or credit cap unknown; not confirmed in the provider console"
+      },
+      "note": "Safety filter, not a chat model. Not offered. Refused."
+    },
+    {
+      "id": "nvidia/nemotron-3.5-content-safety",
+      "provider": "nvidia",
+      "upstream": "gateway",
+      "gatewayModel": "nvidia/nemotron-3.5-content-safety",
+      "routedVia": "nvidia/nvidia/nemotron-3.5-content-safety",
+      "status": "unknown",
+      "verifiedOn": "2026-11-15",
+      "evidence": "NVIDIA account created by the owner on 2026-11-15 through the free NVIDIA Developer Program at build.nvidia.com, which is described as needing no card and is rate-limited (about 40 requests a minute). NVIDIA describes the access as trial use. Owner confirmed on 2026-11-15 that no card or payment detail was asked for.",
+      "limits": {
+        "requestsPerMinute": 40,
+        "source": "third-party reports of the NVIDIA free tier, read 2026-11-15; daily or credit cap unknown; not confirmed in the provider console"
+      },
+      "note": "Safety filter, not a chat model. Not offered. Refused."
+    },
+    {
+      "id": "nvidia/nemotron-parse-2.0",
+      "provider": "nvidia",
+      "upstream": "gateway",
+      "gatewayModel": "nvidia/nemotron-parse-2.0",
+      "routedVia": "nvidia/nvidia/nemotron-parse-2.0",
+      "status": "unknown",
+      "verifiedOn": "2026-11-15",
+      "evidence": "NVIDIA account created by the owner on 2026-11-15 through the free NVIDIA Developer Program at build.nvidia.com, which is described as needing no card and is rate-limited (about 40 requests a minute). NVIDIA describes the access as trial use. Owner confirmed on 2026-11-15 that no card or payment detail was asked for.",
+      "limits": {
+        "requestsPerMinute": 40,
+        "source": "third-party reports of the NVIDIA free tier, read 2026-11-15; daily or credit cap unknown; not confirmed in the provider console"
+      },
+      "note": "Document parser, not a chat model. Not offered. Refused."
+    },
+    {
+      "id": "nvidia/riva-translate-4b-instruct-v2",
+      "provider": "nvidia",
+      "upstream": "gateway",
+      "gatewayModel": "nvidia/riva-translate-4b-instruct-v2",
+      "routedVia": "nvidia/nvidia/riva-translate-4b-instruct-v2",
+      "status": "unknown",
+      "verifiedOn": "2026-11-15",
+      "evidence": "NVIDIA account created by the owner on 2026-11-15 through the free NVIDIA Developer Program at build.nvidia.com, which is described as needing no card and is rate-limited (about 40 requests a minute). NVIDIA describes the access as trial use. Owner confirmed on 2026-11-15 that no card or payment detail was asked for.",
+      "limits": {
+        "requestsPerMinute": 40,
+        "source": "third-party reports of the NVIDIA free tier, read 2026-11-15; daily or credit cap unknown; not confirmed in the provider console"
+      },
+      "note": "Translation model, not a chat model. Not offered. Refused."
+    },
+    {
+      "id": "gemini-3.1-flash-lite",
+      "provider": "google",
+      "upstream": "gateway",
+      "gatewayModel": "gemini-3.1-flash-lite",
+      "routedVia": "google/gemini-3.1-flash-lite",
+      "status": "verified_free",
+      "verifiedOn": "2026-11-19",
+      "evidence": "Google AI Studio API Keys page shows the owner's project with Billing Tier 'Free tier' (no billing account). Successful request through the gateway on 2026-11-13. Answered a test request through the gateway, served by google, on 2026-11-15. Owner re-confirmed on 2026-11-19 that the account has no payment method and no purchased credit.",
+      "limits": {
+        "source": "daily limit unknown; added after the gateway catalogue refreshed on 2026-11-15; not confirmed in the provider console"
+      },
+      "tested": true
+    },
+    {
+      "id": "gemini-3.5-flash-lite",
+      "provider": "google",
+      "upstream": "gateway",
+      "gatewayModel": "gemini-3.5-flash-lite",
+      "routedVia": "google/gemini-3.5-flash-lite",
+      "status": "verified_free",
+      "verifiedOn": "2026-11-19",
+      "evidence": "Google AI Studio API Keys page shows the owner's project with Billing Tier 'Free tier' (no billing account). Successful request through the gateway on 2026-11-13. Answered a test request through the gateway, served by google, on 2026-11-15. Owner re-confirmed on 2026-11-19 that the account has no payment method and no purchased credit.",
+      "limits": {
+        "source": "daily limit unknown; added after the gateway catalogue refreshed on 2026-11-15; not confirmed in the provider console"
+      },
+      "tested": true
+    },
+    {
+      "id": "gemini-3.6-flash",
+      "provider": "google",
+      "upstream": "gateway",
+      "gatewayModel": "gemini-3.6-flash",
+      "routedVia": "google/gemini-3.6-flash",
+      "status": "verified_free",
+      "verifiedOn": "2026-11-19",
+      "evidence": "Google AI Studio API Keys page shows the owner's project with Billing Tier 'Free tier' (no billing account). Successful request through the gateway on 2026-11-13. Answered a test request through the gateway, served by google, on 2026-11-15. Owner re-confirmed on 2026-11-19 that the account has no payment method and no purchased credit.",
+      "limits": {
+        "source": "daily limit unknown; added after the gateway catalogue refreshed on 2026-11-15; not confirmed in the provider console"
+      },
+      "tested": true
+    },
+    {
+      "id": "gemini-3.7-flash",
+      "provider": "google",
+      "upstream": "gateway",
+      "gatewayModel": "gemini-3.7-flash",
+      "routedVia": "google/gemini-3.7-flash",
+      "status": "verified_free",
+      "verifiedOn": "2026-11-19",
+      "evidence": "Google AI Studio API Keys page shows the owner's project with Billing Tier 'Free tier' (no billing account). Successful request through the gateway on 2026-11-13. Answered a test request through the gateway, served by google, on 2026-11-15. Owner re-confirmed on 2026-11-19 that the account has no payment method and no purchased credit.",
+      "limits": {
+        "source": "daily limit unknown; added after the gateway catalogue refreshed on 2026-11-15; not confirmed in the provider console"
+      },
+      "tested": true
+    },
+    {
+      "id": "gemini-3.8-flash",
+      "provider": "google",
+      "upstream": "gateway",
+      "gatewayModel": "gemini-3.8-flash",
+      "routedVia": "google/gemini-3.8-flash",
+      "status": "verified_free",
+      "verifiedOn": "2026-11-19",
+      "evidence": "Google AI Studio API Keys page shows the owner's project with Billing Tier 'Free tier' (no billing account). Successful request through the gateway on 2026-11-13. Answered a test request through the gateway, served by google, on 2026-11-15. Same account and free terms as gemini-3.1-flash-lite. This model answered through the gateway on 2026-11-18 after an earlier failed test. Same account and free terms as gemma-4-31b-it. This model answered through the gateway on 2026-11-18 after an earlier failed test. Owner re-confirmed on 2026-11-19 that the account has no payment method and no purchased credit.",
+      "limits": {
+        "source": "daily limit unknown; added after the gateway catalogue refreshed on 2026-11-15; not confirmed in the provider console"
+      },
+      "note": "Approved on 2026-11-18 by tools/recheck.mjs. Earlier: Not tested on 2026-11-18: the gateway stopped answering during the re-check, so this says nothing about the model. It failed an earlier test on 2026-11-15. Refu",
+      "tested": true
+    },
+    {
+      "id": "gemini-flash-latest",
+      "provider": "google",
+      "upstream": "gateway",
+      "gatewayModel": "gemini-flash-latest",
+      "routedVia": "google/gemini-flash-latest",
+      "status": "unknown",
+      "verifiedOn": "2026-11-15",
+      "evidence": "Google AI Studio API Keys page shows the owner's project with Billing Tier 'Free tier' (no billing account). Successful request through the gateway on 2026-11-13.",
+      "limits": {
+        "source": "daily limit unknown; added after the gateway catalogue refreshed on 2026-11-15; not confirmed in the provider console"
+      },
+      "note": "Moving alias: the model behind it can change without notice. Not offered. Refused."
+    },
+    {
+      "id": "gemini-flash-lite-latest",
+      "provider": "google",
+      "upstream": "gateway",
+      "gatewayModel": "gemini-flash-lite-latest",
+      "routedVia": "google/gemini-flash-lite-latest",
+      "status": "unknown",
+      "verifiedOn": "2026-11-15",
+      "evidence": "Google AI Studio API Keys page shows the owner's project with Billing Tier 'Free tier' (no billing account). Successful request through the gateway on 2026-11-13.",
+      "limits": {
+        "source": "daily limit unknown; added after the gateway catalogue refreshed on 2026-11-15; not confirmed in the provider console"
+      },
+      "note": "Moving alias: the model behind it can change without notice. Not offered. Refused."
+    },
+    {
+      "id": "gemini-robotics-er-2-preview",
+      "provider": "google",
+      "upstream": "gateway",
+      "gatewayModel": "gemini-robotics-er-2-preview",
+      "routedVia": "google/gemini-robotics-er-2-preview",
+      "status": "unknown",
+      "verifiedOn": "2026-11-15",
+      "evidence": "Google AI Studio API Keys page shows the owner's project with Billing Tier 'Free tier' (no billing account). Successful request through the gateway on 2026-11-13.",
+      "limits": {
+        "source": "daily limit unknown; added after the gateway catalogue refreshed on 2026-11-15; not confirmed in the provider console"
+      },
+      "note": "Robotics model, not a general chat model. Not offered. Refused."
+    },
+    {
+      "id": "allam-2-7b",
+      "provider": "groq",
+      "upstream": "gateway",
+      "gatewayModel": "allam-2-7b",
+      "routedVia": "groq/allam-2-7b",
+      "status": "verified_free",
+      "verifiedOn": "2026-11-19",
+      "evidence": "Groq account created by the owner on 2026-11-15 with no payment method attached; Groq states its Free tier needs no credit card and is capped by rate limits. Key accepted by the gateway (healthy) on 2026-11-15. Answered a test request through the gateway, served by groq, on 2026-11-15. Owner re-confirmed on 2026-11-19 that the account has no payment method and no purchased credit.",
+      "limits": {
+        "source": "daily limit unknown; added after the gateway catalogue refreshed on 2026-11-15; not confirmed in the provider console"
+      },
+      "tested": true,
+      "toolCalls": {
+        "ok": false,
+        "on": "2026-11-19"
+      }
+    },
+    {
+      "id": "qwen/qwen3.8-27b",
+      "provider": "groq",
+      "upstream": "gateway",
+      "gatewayModel": "qwen/qwen3.8-27b",
+      "routedVia": "groq/qwen/qwen3.8-27b",
+      "status": "verified_free",
+      "verifiedOn": "2026-11-19",
+      "evidence": "Groq account created by the owner on 2026-11-15 with no payment method attached; Groq states its Free tier needs no credit card and is capped by rate limits. Key accepted by the gateway (healthy) on 2026-11-15. Answered a test request through the gateway, served by groq, on 2026-11-15. Owner re-confirmed on 2026-11-19 that the account has no payment method and no purchased credit.",
+      "limits": {
+        "source": "daily limit unknown; added after the gateway catalogue refreshed on 2026-11-15; not confirmed in the provider console"
+      },
+      "tested": true,
+      "toolCalls": {
+        "ok": true,
+        "on": "2026-11-19"
+      }
+    },
+    {
+      "id": "meta-llama/llama-prompt-guard-2-22m",
+      "provider": "groq",
+      "upstream": "gateway",
+      "gatewayModel": "meta-llama/llama-prompt-guard-2-22m",
+      "routedVia": "groq/meta-llama/llama-prompt-guard-2-22m",
+      "status": "unknown",
+      "verifiedOn": "2026-11-15",
+      "evidence": "Groq account created by the owner on 2026-11-15 with no payment method attached; Groq states its Free tier needs no credit card and is capped by rate limits. Key accepted by the gateway (healthy) on 2026-11-15.",
+      "limits": {
+        "source": "daily limit unknown; added after the gateway catalogue refreshed on 2026-11-15; not confirmed in the provider console"
+      },
+      "note": "Safety filter, not a chat model. Not offered. Refused."
+    },
+    {
+      "id": "meta-llama/llama-prompt-guard-2-86m",
+      "provider": "groq",
+      "upstream": "gateway",
+      "gatewayModel": "meta-llama/llama-prompt-guard-2-86m",
+      "routedVia": "groq/meta-llama/llama-prompt-guard-2-86m",
+      "status": "unknown",
+      "verifiedOn": "2026-11-15",
+      "evidence": "Groq account created by the owner on 2026-11-15 with no payment method attached; Groq states its Free tier needs no credit card and is capped by rate limits. Key accepted by the gateway (healthy) on 2026-11-15.",
+      "limits": {
+        "source": "daily limit unknown; added after the gateway catalogue refreshed on 2026-11-15; not confirmed in the provider console"
+      },
+      "note": "Safety filter, not a chat model. Not offered. Refused."
+    },
+    {
+      "id": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+      "provider": "cloudflare",
+      "upstream": "gateway",
+      "gatewayModel": "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+      "routedVia": "cloudflare/@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+      "status": "verified_free",
+      "verifiedOn": "2026-11-19",
+      "evidence": "Cloudflare account created by the owner on 2026-11-15 with no payment method attached; Cloudflare's Workers AI pricing page gives every account 10,000 Neurons per day at no charge and says more requires the Workers Paid plan, so a Workers Free account cannot be billed. Key accepted by the gateway (healthy) on 2026-11-15. Answered a test request through the gateway, served by cloudflare, on 2026-11-15. Owner re-confirmed on 2026-11-19 that the account has no payment method and no purchased credit.",
+      "limits": {
+        "neuronsPerDay": 10000,
+        "shared": true,
+        "source": "Cloudflare Workers AI pricing page, read 2026-11-15; one allowance shared by all Cloudflare models; not confirmed in the provider console"
+      },
+      "tested": true,
+      "toolCalls": {
+        "ok": false,
+        "on": "2026-11-19"
+      }
+    },
+    {
+      "id": "@cf/meta/llama-3.1-8b-instruct-fp8",
+      "provider": "cloudflare",
+      "upstream": "gateway",
+      "gatewayModel": "@cf/meta/llama-3.1-8b-instruct-fp8",
+      "routedVia": "cloudflare/@cf/meta/llama-3.1-8b-instruct-fp8",
+      "status": "verified_free",
+      "verifiedOn": "2026-11-19",
+      "evidence": "Cloudflare account created by the owner on 2026-11-15 with no payment method attached; Cloudflare's Workers AI pricing page gives every account 10,000 Neurons per day at no charge and says more requires the Workers Paid plan, so a Workers Free account cannot be billed. Key accepted by the gateway (healthy) on 2026-11-15. Answered a test request through the gateway, served by cloudflare, on 2026-11-15. Owner re-confirmed on 2026-11-19 that the account has no payment method and no purchased credit.",
+      "limits": {
+        "neuronsPerDay": 10000,
+        "shared": true,
+        "source": "Cloudflare Workers AI pricing page, read 2026-11-15; one allowance shared by all Cloudflare models; not confirmed in the provider console"
+      },
+      "tested": true,
+      "toolCalls": {
+        "ok": true,
+        "on": "2026-11-19"
+      }
+    },
+    {
+      "id": "@cf/meta/llama-3.2-11b-vision-instruct",
+      "provider": "cloudflare",
+      "upstream": "gateway",
+      "gatewayModel": "@cf/meta/llama-3.2-11b-vision-instruct",
+      "routedVia": "cloudflare/@cf/meta/llama-3.2-11b-vision-instruct",
+      "status": "unknown",
+      "verifiedOn": "2026-11-15",
+      "evidence": "Cloudflare account created by the owner on 2026-11-15 with no payment method attached; Cloudflare's Workers AI pricing page gives every account 10,000 Neurons per day at no charge and says more requires the Workers Paid plan, so a Workers Free account cannot be billed. Key accepted by the gateway (healthy) on 2026-11-15.",
+      "limits": {
+        "neuronsPerDay": 10000,
+        "shared": true,
+        "source": "Cloudflare Workers AI pricing page, read 2026-11-15; one allowance shared by all Cloudflare models; not confirmed in the provider console"
+      },
+      "note": "Re-checked on 2026-11-18: 429 rate_limit_exceeded: Cloudflare API error 403: AiError: Model Agreement: Prior to using this model, you must su. Refused until re-checked."
+    },
+    {
+      "id": "@cf/meta/llama-3.2-3b-instruct",
+      "provider": "cloudflare",
+      "upstream": "gateway",
+      "gatewayModel": "@cf/meta/llama-3.2-3b-instruct",
+      "routedVia": "cloudflare/@cf/meta/llama-3.2-3b-instruct",
+      "status": "verified_free",
+      "verifiedOn": "2026-11-19",
+      "evidence": "Cloudflare account created by the owner on 2026-11-15 with no payment method attached; Cloudflare's Workers AI pricing page gives every account 10,000 Neurons per day at no charge and says more requires the Workers Paid plan, so a Workers Free account cannot be billed. Key accepted by the gateway (healthy) on 2026-11-15. Answered a test request through the gateway, served by cloudflare, on 2026-11-15. Owner re-confirmed on 2026-11-19 that the account has no payment method and no purchased credit.",
+      "limits": {
+        "neuronsPerDay": 10000,
+        "shared": true,
+        "source": "Cloudflare Workers AI pricing page, read 2026-11-15; one allowance shared by all Cloudflare models; not confirmed in the provider console"
+      },
+      "tested": true,
+      "toolCalls": {
+        "ok": false,
+        "on": "2026-11-19"
+      }
+    },
+    {
+      "id": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+      "provider": "cloudflare",
+      "upstream": "gateway",
+      "gatewayModel": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+      "routedVia": "cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct",
+      "status": "verified_free",
+      "verifiedOn": "2026-11-19",
+      "evidence": "Cloudflare account created by the owner on 2026-11-15 with no payment method attached; Cloudflare's Workers AI pricing page gives every account 10,000 Neurons per day at no charge and says more requires the Workers Paid plan, so a Workers Free account cannot be billed. Key accepted by the gateway (healthy) on 2026-11-15. Answered a test request through the gateway, served by cloudflare, on 2026-11-15. Owner re-confirmed on 2026-11-19 that the account has no payment method and no purchased credit.",
+      "limits": {
+        "neuronsPerDay": 10000,
+        "shared": true,
+        "source": "Cloudflare Workers AI pricing page, read 2026-11-15; one allowance shared by all Cloudflare models; not confirmed in the provider console"
+      },
+      "tested": true,
+      "toolCalls": {
+        "ok": true,
+        "on": "2026-11-19"
+      }
+    },
+    {
+      "id": "@cf/openai/gpt-oss-20b",
+      "provider": "cloudflare",
+      "upstream": "gateway",
+      "gatewayModel": "@cf/openai/gpt-oss-20b",
+      "routedVia": "cloudflare/@cf/openai/gpt-oss-20b",
+      "status": "verified_free",
+      "verifiedOn": "2026-11-19",
+      "evidence": "Cloudflare account created by the owner on 2026-11-15 with no payment method attached; Cloudflare's Workers AI pricing page gives every account 10,000 Neurons per day at no charge and says more requires the Workers Paid plan, so a Workers Free account cannot be billed. Key accepted by the gateway (healthy) on 2026-11-15. Answered a test request through the gateway, served by cloudflare, on 2026-11-15. Owner re-confirmed on 2026-11-19 that the account has no payment method and no purchased credit.",
+      "limits": {
+        "neuronsPerDay": 10000,
+        "shared": true,
+        "source": "Cloudflare Workers AI pricing page, read 2026-11-15; one allowance shared by all Cloudflare models; not confirmed in the provider console"
+      },
+      "tested": true,
+      "toolCalls": {
+        "ok": true,
+        "on": "2026-11-19"
+      }
+    },
+    {
+      "id": "@cf/qwen/qwen2.5-coder-32b-instruct",
+      "provider": "cloudflare",
+      "upstream": "gateway",
+      "gatewayModel": "@cf/qwen/qwen2.5-coder-32b-instruct",
+      "routedVia": "cloudflare/@cf/qwen/qwen2.5-coder-32b-instruct",
+      "status": "verified_free",
+      "verifiedOn": "2026-11-19",
+      "evidence": "Cloudflare account created by the owner on 2026-11-15 with no payment method attached; Cloudflare's Workers AI pricing page gives every account 10,000 Neurons per day at no charge and says more requires the Workers Paid plan, so a Workers Free account cannot be billed. Key accepted by the gateway (healthy) on 2026-11-15. Answered a test request through the gateway, served by cloudflare, on 2026-11-15. Owner re-confirmed on 2026-11-19 that the account has no payment method and no purchased credit.",
+      "limits": {
+        "neuronsPerDay": 10000,
+        "shared": true,
+        "source": "Cloudflare Workers AI pricing page, read 2026-11-15; one allowance shared by all Cloudflare models; not confirmed in the provider console"
+      },
+      "tested": true,
+      "toolCalls": {
+        "ok": false,
+        "on": "2026-11-19"
+      }
+    },
+    {
+      "id": "@cf/qwen/qwen3.8-27b",
+      "provider": "cloudflare",
+      "upstream": "gateway",
+      "gatewayModel": "@cf/qwen/qwen3.8-27b",
+      "routedVia": "cloudflare/@cf/qwen/qwen3.8-27b",
+      "status": "verified_free",
+      "verifiedOn": "2026-11-19",
+      "evidence": "Cloudflare account created by the owner on 2026-11-15 with no payment method attached; Cloudflare's Workers AI pricing page gives every account 10,000 Neurons per day at no charge and says more requires the Workers Paid plan, so a Workers Free account cannot be billed. Key accepted by the gateway (healthy) on 2026-11-15. Answered a test request through the gateway, served by cloudflare, on 2026-11-15. Owner re-confirmed on 2026-11-19 that the account has no payment method and no purchased credit.",
+      "limits": {
+        "neuronsPerDay": 10000,
+        "shared": true,
+        "source": "Cloudflare Workers AI pricing page, read 2026-11-15; one allowance shared by all Cloudflare models; not confirmed in the provider console"
+      },
+      "tested": true,
+      "toolCalls": {
+        "ok": true,
+        "on": "2026-11-19"
+      }
+    },
+    {
+      "id": "@cf/qwen/qwq-32b",
+      "provider": "cloudflare",
+      "upstream": "gateway",
+      "gatewayModel": "@cf/qwen/qwq-32b",
+      "routedVia": "cloudflare/@cf/qwen/qwq-32b",
+      "status": "verified_free",
+      "verifiedOn": "2026-11-19",
+      "evidence": "Cloudflare account created by the owner on 2026-11-15 with no payment method attached; Cloudflare's Workers AI pricing page gives every account 10,000 Neurons per day at no charge and says more requires the Workers Paid plan, so a Workers Free account cannot be billed. Key accepted by the gateway (healthy) on 2026-11-15. Answered a test request through the gateway, served by cloudflare, on 2026-11-15. Owner re-confirmed on 2026-11-19 that the account has no payment method and no purchased credit.",
+      "limits": {
+        "neuronsPerDay": 10000,
+        "shared": true,
+        "source": "Cloudflare Workers AI pricing page, read 2026-11-15; one allowance shared by all Cloudflare models; not confirmed in the provider console"
+      },
+      "tested": true,
+      "toolCalls": {
+        "ok": true,
+        "on": "2026-11-19"
+      }
+    },
+    {
+      "id": "@cf/google/gemma-2b-it-lora",
+      "provider": "cloudflare",
+      "upstream": "gateway",
+      "gatewayModel": "@cf/google/gemma-2b-it-lora",
+      "routedVia": "cloudflare/@cf/google/gemma-2b-it-lora",
+      "status": "unknown",
+      "verifiedOn": "2026-11-15",
+      "evidence": "Cloudflare account created by the owner on 2026-11-15 with no payment method attached; Cloudflare's Workers AI pricing page gives every account 10,000 Neurons per day at no charge and says more requires the Workers Paid plan, so a Workers Free account cannot be billed. Key accepted by the gateway (healthy) on 2026-11-15.",
+      "limits": {
+        "neuronsPerDay": 10000,
+        "shared": true,
+        "source": "Cloudflare Workers AI pricing page, read 2026-11-15; one allowance shared by all Cloudflare models; not confirmed in the provider console"
+      },
+      "note": "Small base model for fine-tuning. Not offered. Refused."
+    },
+    {
+      "id": "@cf/google/gemma-7b-it-lora",
+      "provider": "cloudflare",
+      "upstream": "gateway",
+      "gatewayModel": "@cf/google/gemma-7b-it-lora",
+      "routedVia": "cloudflare/@cf/google/gemma-7b-it-lora",
+      "status": "unknown",
+      "verifiedOn": "2026-11-15",
+      "evidence": "Cloudflare account created by the owner on 2026-11-15 with no payment method attached; Cloudflare's Workers AI pricing page gives every account 10,000 Neurons per day at no charge and says more requires the Workers Paid plan, so a Workers Free account cannot be billed. Key accepted by the gateway (healthy) on 2026-11-15.",
+      "limits": {
+        "neuronsPerDay": 10000,
+        "shared": true,
+        "source": "Cloudflare Workers AI pricing page, read 2026-11-15; one allowance shared by all Cloudflare models; not confirmed in the provider console"
+      },
+      "note": "Small base model for fine-tuning. Not offered. Refused."
+    },
+    {
+      "id": "@cf/meta-llama/llama-2-7b-chat-hf-lora",
+      "provider": "cloudflare",
+      "upstream": "gateway",
+      "gatewayModel": "@cf/meta-llama/llama-2-7b-chat-hf-lora",
+      "routedVia": "cloudflare/@cf/meta-llama/llama-2-7b-chat-hf-lora",
+      "status": "unknown",
+      "verifiedOn": "2026-11-15",
+      "evidence": "Cloudflare account created by the owner on 2026-11-15 with no payment method attached; Cloudflare's Workers AI pricing page gives every account 10,000 Neurons per day at no charge and says more requires the Workers Paid plan, so a Workers Free account cannot be billed. Key accepted by the gateway (healthy) on 2026-11-15.",
+      "limits": {
+        "neuronsPerDay": 10000,
+        "shared": true,
+        "source": "Cloudflare Workers AI pricing page, read 2026-11-15; one allowance shared by all Cloudflare models; not confirmed in the provider console"
+      },
+      "note": "Old base model for fine-tuning. Not offered. Refused."
+    },
+    {
+      "id": "@cf/mistral/mistral-7b-instruct-v0.2-lora",
+      "provider": "cloudflare",
+      "upstream": "gateway",
+      "gatewayModel": "@cf/mistral/mistral-7b-instruct-v0.2-lora",
+      "routedVia": "cloudflare/@cf/mistral/mistral-7b-instruct-v0.2-lora",
+      "status": "unknown",
+      "verifiedOn": "2026-11-15",
+      "evidence": "Cloudflare account created by the owner on 2026-11-15 with no payment method attached; Cloudflare's Workers AI pricing page gives every account 10,000 Neurons per day at no charge and says more requires the Workers Paid plan, so a Workers Free account cannot be billed. Key accepted by the gateway (healthy) on 2026-11-15.",
+      "limits": {
+        "neuronsPerDay": 10000,
+        "shared": true,
+        "source": "Cloudflare Workers AI pricing page, read 2026-11-15; one allowance shared by all Cloudflare models; not confirmed in the provider console"
+      },
+      "note": "Old base model for fine-tuning. Not offered. Refused."
+    },
+    {
+      "id": "@cf/meta/llama-3.2-1b-instruct",
+      "provider": "cloudflare",
+      "upstream": "gateway",
+      "gatewayModel": "@cf/meta/llama-3.2-1b-instruct",
+      "routedVia": "cloudflare/@cf/meta/llama-3.2-1b-instruct",
+      "status": "unknown",
+      "verifiedOn": "2026-11-15",
+      "evidence": "Cloudflare account created by the owner on 2026-11-15 with no payment method attached; Cloudflare's Workers AI pricing page gives every account 10,000 Neurons per day at no charge and says more requires the Workers Paid plan, so a Workers Free account cannot be billed. Key accepted by the gateway (healthy) on 2026-11-15.",
+      "limits": {
+        "neuronsPerDay": 10000,
+        "shared": true,
+        "source": "Cloudflare Workers AI pricing page, read 2026-11-15; one allowance shared by all Cloudflare models; not confirmed in the provider console"
+      },
+      "note": "Very small model. Not offered. Refused."
+    },
+    {
+      "id": "@cf/llava-hf/llava-1.5-7b-hf",
+      "provider": "cloudflare",
+      "upstream": "gateway",
+      "gatewayModel": "@cf/llava-hf/llava-1.5-7b-hf",
+      "routedVia": "cloudflare/@cf/llava-hf/llava-1.5-7b-hf",
+      "status": "unknown",
+      "verifiedOn": "2026-11-15",
+      "evidence": "Cloudflare account created by the owner on 2026-11-15 with no payment method attached; Cloudflare's Workers AI pricing page gives every account 10,000 Neurons per day at no charge and says more requires the Workers Paid plan, so a Workers Free account cannot be billed. Key accepted by the gateway (healthy) on 2026-11-15.",
+      "limits": {
+        "neuronsPerDay": 10000,
+        "shared": true,
+        "source": "Cloudflare Workers AI pricing page, read 2026-11-15; one allowance shared by all Cloudflare models; not confirmed in the provider console"
+      },
+      "note": "Image-description model. Not offered. Refused."
+    },
+    {
+      "id": "@cf/moondream/moondream3.1-9B-A2B",
+      "provider": "cloudflare",
+      "upstream": "gateway",
+      "gatewayModel": "@cf/moondream/moondream3.1-9B-A2B",
+      "routedVia": "cloudflare/@cf/moondream/moondream3.1-9B-A2B",
+      "status": "unknown",
+      "verifiedOn": "2026-11-15",
+      "evidence": "Cloudflare account created by the owner on 2026-11-15 with no payment method attached; Cloudflare's Workers AI pricing page gives every account 10,000 Neurons per day at no charge and says more requires the Workers Paid plan, so a Workers Free account cannot be billed. Key accepted by the gateway (healthy) on 2026-11-15.",
+      "limits": {
+        "neuronsPerDay": 10000,
+        "shared": true,
+        "source": "Cloudflare Workers AI pricing page, read 2026-11-15; one allowance shared by all Cloudflare models; not confirmed in the provider console"
+      },
+      "note": "Image-description model. Not offered. Refused."
+    },
+    {
+      "id": "@cf/meta/llama-guard-3-8b",
+      "provider": "cloudflare",
+      "upstream": "gateway",
+      "gatewayModel": "@cf/meta/llama-guard-3-8b",
+      "routedVia": "cloudflare/@cf/meta/llama-guard-3-8b",
+      "status": "unknown",
+      "verifiedOn": "2026-11-15",
+      "evidence": "Cloudflare account created by the owner on 2026-11-15 with no payment method attached; Cloudflare's Workers AI pricing page gives every account 10,000 Neurons per day at no charge and says more requires the Workers Paid plan, so a Workers Free account cannot be billed. Key accepted by the gateway (healthy) on 2026-11-15.",
+      "limits": {
+        "neuronsPerDay": 10000,
+        "shared": true,
+        "source": "Cloudflare Workers AI pricing page, read 2026-11-15; one allowance shared by all Cloudflare models; not confirmed in the provider console"
+      },
+      "note": "Safety filter, not a chat model. Not offered. Refused."
+    },
+    {
+      "id": "cohere/north-mini-code:free",
+      "provider": "openrouter",
+      "upstream": "gateway",
+      "gatewayModel": "cohere/north-mini-code:free",
+      "routedVia": "openrouter/cohere/north-mini-code:free",
+      "status": "verified_free",
+      "verifiedOn": "2026-11-19",
+      "evidence": "OpenRouter model whose id ends in \":free\": OpenRouter charges nothing per token for these and limits them per account (20 requests a minute, 50 a day without purchased credits). The account must hold no purchased credits and no payment method. Answered a test request through the gateway, served by openrouter, on 2026-11-15. Owner re-confirmed on 2026-11-19 that the account has no payment method and no purchased credit.",
+      "limits": {
+        "requestsPerDay": 50,
+        "shared": true,
+        "source": "OpenRouter free-model limits as reported 2026-11-15; one allowance shared by all OpenRouter models; not confirmed in the provider console"
+      },
+      "tested": true,
+      "toolCalls": {
+        "ok": true,
+        "on": "2026-11-19"
+      }
+    },
+    {
+      "id": "dots-studio/dots-3-note-preview:free",
+      "provider": "openrouter",
+      "upstream": "gateway",
+      "gatewayModel": "dots-studio/dots-3-note-preview:free",
+      "routedVia": "openrouter/dots-studio/dots-3-note-preview:free",
+      "status": "verified_free",
+      "verifiedOn": "2026-11-19",
+      "evidence": "OpenRouter model whose id ends in \":free\": OpenRouter charges nothing per token for these and limits them per account (20 requests a minute, 50 a day without purchased credits). The account must hold no purchased credits and no payment method. Answered a test request through the gateway, served by openrouter, on 2026-11-15. Owner re-confirmed on 2026-11-19 that the account has no payment method and no purchased credit.",
+      "limits": {
+        "requestsPerDay": 50,
+        "shared": true,
+        "source": "OpenRouter free-model limits as reported 2026-11-15; one allowance shared by all OpenRouter models; not confirmed in the provider console"
+      },
+      "tested": true,
+      "toolCalls": {
+        "ok": true,
+        "on": "2026-11-19"
+      }
+    },
+    {
+      "id": "google/gemma-4-26b-a4b-it:free",
+      "provider": "openrouter",
+      "upstream": "gateway",
+      "gatewayModel": "google/gemma-4-26b-a4b-it:free",
+      "routedVia": "openrouter/google/gemma-4-26b-a4b-it:free",
+      "status": "unknown",
+      "verifiedOn": "2026-11-15",
+      "evidence": "OpenRouter model whose id ends in \":free\": OpenRouter charges nothing per token for these and limits them per account (20 requests a minute, 50 a day without purchased credits). The account must hold no purchased credits and no payment method.",
+      "limits": {
+        "requestsPerDay": 50,
+        "shared": true,
+        "source": "OpenRouter free-model limits as reported 2026-11-15; one allowance shared by all OpenRouter models; not confirmed in the provider console"
+      },
+      "note": "Re-checked on 2026-11-18: 429 rate_limit_exceeded: OpenRouter API error 429: Provider returned error. Refused until re-checked."
+    },
+    {
+      "id": "google/gemma-4-31b-it:free",
+      "provider": "openrouter",
+      "upstream": "gateway",
+      "gatewayModel": "google/gemma-4-31b-it:free",
+      "routedVia": "openrouter/google/gemma-4-31b-it:free",
+      "status": "unknown",
+      "verifiedOn": "2026-11-15",
+      "evidence": "OpenRouter model whose id ends in \":free\": OpenRouter charges nothing per token for these and limits them per account (20 requests a minute, 50 a day without purchased credits). The account must hold no purchased credits and no payment method.",
+      "limits": {
+        "requestsPerDay": 50,
+        "shared": true,
+        "source": "OpenRouter free-model limits as reported 2026-11-15; one allowance shared by all OpenRouter models; not confirmed in the provider console"
+      },
+      "note": "Re-checked on 2026-11-18: 429 rate_limit_exceeded: OpenRouter API error 429: Provider returned error. Refused until re-checked."
+    },
+    {
+      "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "provider": "openrouter",
+      "upstream": "gateway",
+      "gatewayModel": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "routedVia": "openrouter/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "status": "verified_free",
+      "verifiedOn": "2026-11-19",
+      "evidence": "OpenRouter model whose id ends in \":free\": OpenRouter charges nothing per token for these and limits them per account (20 requests a minute, 50 a day without purchased credits). The account must hold no purchased credits and no payment method. Answered a test request through the gateway, served by openrouter, on 2026-11-15. Owner re-confirmed on 2026-11-19 that the account has no payment method and no purchased credit.",
+      "limits": {
+        "requestsPerDay": 50,
+        "shared": true,
+        "source": "OpenRouter free-model limits as reported 2026-11-15; one allowance shared by all OpenRouter models; not confirmed in the provider console"
+      },
+      "tested": true,
+      "toolCalls": {
+        "ok": false,
+        "on": "2026-11-19"
+      }
+    },
+    {
+      "id": "nvidia/nemotron-3.5-lightning:free",
+      "provider": "openrouter",
+      "upstream": "gateway",
+      "gatewayModel": "nvidia/nemotron-3.5-lightning:free",
+      "routedVia": "openrouter/nvidia/nemotron-3.5-lightning:free",
+      "status": "verified_free",
+      "verifiedOn": "2026-11-19",
+      "evidence": "OpenRouter model whose id ends in \":free\": OpenRouter charges nothing per token for these and limits them per account (20 requests a minute, 50 a day without purchased credits). The account must hold no purchased credits and no payment method. Answered a test request through the gateway, served by openrouter, on 2026-11-15. Owner re-confirmed on 2026-11-19 that the account has no payment method and no purchased credit.",
+      "limits": {
+        "requestsPerDay": 50,
+        "shared": true,
+        "source": "OpenRouter free-model limits as reported 2026-11-15; one allowance shared by all OpenRouter models; not confirmed in the provider console"
+      },
+      "tested": true,
+      "toolCalls": {
+        "ok": true,
+        "on": "2026-11-19"
+      }
+    },
+    {
+      "id": "nvidia/nemotron-3.5-super-vl:free",
+      "provider": "openrouter",
+      "upstream": "gateway",
+      "gatewayModel": "nvidia/nemotron-3.5-super-vl:free",
+      "routedVia": "openrouter/nvidia/nemotron-3.5-super-vl:free",
+      "status": "verified_free",
+      "verifiedOn": "2026-11-19",
+      "evidence": "OpenRouter model whose id ends in \":free\": OpenRouter charges nothing per token for these and limits them per account (20 requests a minute, 50 a day without purchased credits). The account must hold no purchased credits and no payment method. Answered a test request through the gateway, served by openrouter, on 2026-11-15. Owner re-confirmed on 2026-11-19 that the account has no payment method and no purchased credit.",
+      "limits": {
+        "requestsPerDay": 50,
+        "shared": true,
+        "source": "OpenRouter free-model limits as reported 2026-11-15; one allowance shared by all OpenRouter models; not confirmed in the provider console"
+      },
+      "tested": true,
+      "toolCalls": {
+        "ok": false,
+        "on": "2026-11-19"
+      }
+    },
+    {
+      "id": "glm-4.7-flash",
+      "provider": "zhipu",
+      "upstream": "gateway",
+      "gatewayModel": "glm-4.7-flash",
+      "routedVia": "zhipu/glm-4.7-flash",
+      "status": "verified_free",
+      "evidence": "Z.ai's API pricing table lists GLM-4.7-Flash, GLM-4.5-Flash and GLM-4.6V-Flash as Free for input and output (docs.z.ai pricing, as quoted by several independent listings read on 2026-11-18; no card reported at sign-up). Key added to the gateway on 2026-11-18 and shown healthy. The account owner confirmed on 2026-11-18 that Z.ai asked for no card or payment detail at sign-up. Applies only while the Z.ai account holds no payment method and no purchased balance. Owner re-confirmed on 2026-11-19 that the account has no payment method and no purchased credit.",
+      "verifiedOn": "2026-11-19",
+      "note": "On 2026-11-18 the gateway served this name from cloudflare/@cf/zai-org/glm-4.7-flash, not from zhipu/glm-4.7-flash. This route itself is untested.",
+      "limits": {
+        "shared": true,
+        "source": "Z.ai publishes no daily figure; reported limit is one request at a time; not confirmed in the provider console"
+      },
+      "toolCalls": {
+        "ok": true,
+        "on": "2026-11-19"
+      }
+    },
+    {
+      "id": "glm-4.5-flash",
+      "provider": "zhipu",
+      "upstream": "gateway",
+      "gatewayModel": "glm-4.5-flash",
+      "routedVia": "zhipu/glm-4.5-flash",
+      "status": "verified_free",
+      "evidence": "Z.ai's API pricing table lists GLM-4.7-Flash, GLM-4.5-Flash and GLM-4.6V-Flash as Free for input and output (docs.z.ai pricing, as quoted by several independent listings read on 2026-11-18; no card reported at sign-up). Key added to the gateway on 2026-11-18 and shown healthy. The account owner confirmed on 2026-11-18 that Z.ai asked for no card or payment detail at sign-up. Applies only while the Z.ai account holds no payment method and no purchased balance. Answered a test request through the gateway, served by zhipu, on 2026-11-18. Owner re-confirmed on 2026-11-19 that the account has no payment method and no purchased credit.",
+      "verifiedOn": "2026-11-19",
+      "note": "Not tested on 2026-11-18: temporary problem (429) rate_limit_exceeded: All models exhausted: 1 route checked (1 rate-limited or on cooldown). Add more API keys or wait for",
+      "limits": {
+        "shared": true,
+        "source": "Z.ai publishes no daily figure; reported limit is one request at a time; not confirmed in the provider console"
+      },
+      "tested": true,
+      "toolCalls": {
+        "ok": true,
+        "on": "2026-11-19"
+      }
+    },
+    {
+      "id": "glm-4.6v-flash",
+      "provider": "zhipu",
+      "upstream": "gateway",
+      "gatewayModel": "glm-4.6v-flash",
+      "routedVia": "zhipu/glm-4.6v-flash",
+      "status": "unknown",
+      "evidence": "Z.ai's API pricing table lists GLM-4.7-Flash, GLM-4.5-Flash and GLM-4.6V-Flash as Free for input and output (docs.z.ai pricing, as quoted by several independent listings read on 2026-11-18; no card reported at sign-up). Key added to the gateway on 2026-11-18 and shown healthy. The account owner confirmed on 2026-11-18 that Z.ai asked for no card or payment detail at sign-up. Applies only while the Z.ai account holds no payment method and no purchased balance.",
+      "verifiedOn": "2026-11-18",
+      "note": "Z.ai answered 429 (model under heavy traffic) on every attempt on 2026-11-18 and 2026-11-19; it has never answered. Not offered. Refused. The free terms were not in doubt: to try again, change this note to end with \"Refused until re-checked.\" and run tools/recheck.mjs.",
+      "limits": {
+        "shared": true,
+        "source": "Z.ai publishes no daily figure; reported limit is one request at a time; not confirmed in the provider console"
+      }
+    },
+    {
+      "id": "qwen3-vl:8b",
+      "provider": "local",
+      "upstream": "ollama",
+      "status": "verified_free",
+      "vision": true,
+      "tested": true,
+      "verifiedOn": "2026-11-19",
+      "evidence": "Runs on this PC through Ollama. Installed on 2026-11-19; read a test picture correctly (2 of 2 numbers) in 24.5 s. No provider, no account, no network.",
+      "limits": {
+        "requestsPerDay": null,
+        "note": "No daily cap. Reads pictures: photos, scans, screenshots. Pictures are only ever read on this PC."
+      }
+    }
+  ],
+  "recheckNote": "Set to 36500 days (no practical expiry) on 2026-11-20 at the owner's request: a monthly renewal was not workable. The protection that remains is that none of the provider accounts has a payment method. If one is ever added, run tools/renew.mjs and answer n for that provider."
+}

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIHubPro Chat</title>
+<link rel="stylesheet" href="/ui/app.css">
+</head>
+<body>
+<aside id="side">
+  <div class="brand">AIHubPro <span class="badge" title="Only approved free models can be called">FREE ONLY</span></div>
+  <button id="new" type="button">New chat</button>
+  <div class="sidehead">Saved chats</div>
+  <nav id="chatlist" aria-label="Saved chats"></nav>
+  <button id="nightbtn" type="button" class="ghost" title="Jobs you queued for AIHubPro to do later, and their results">Night Shift</button>
+  <button id="usagebtn" type="button" class="ghost">Usage</button>
+</aside>
+<div id="mainwrap">
+  <header>
+    <button id="menu" type="button" class="ghost" aria-label="Show or hide saved chats">☰</button>
+    <label for="model" class="sr">Model</label>
+    <select id="model" aria-label="Model"></select>
+    <label for="role" class="sr">Role</label>
+    <select id="role" aria-label="Role" title="Give the model a job: it answers as a specialist in that area"></select>
+  </header>
+  <div id="modelinfo" class="modelinfo" aria-live="polite"></div>
+  <main id="chat" aria-live="polite"></main>
+  <section id="usage" hidden aria-label="Usage today"></section>
+  <section id="night" hidden aria-label="Night Shift jobs"></section>
+  <div id="notice" class="notice" hidden></div>
+  <form id="form" autocomplete="off">
+    <textarea id="input" rows="1" placeholder="Ask something. Enter to send, Shift+Enter for a new line." aria-label="Message"></textarea>
+    <label for="mode" class="sr">What to make</label>
+    <select id="mode" aria-label="What to make" title="Chat with a model, or make a picture or a short video on this PC">
+      <option value="chat">Chat</option>
+      <option value="image">Image</option>
+      <option value="video">Video</option>
+    </select>
+    <label for="msize" class="sr">Size</label>
+    <select id="msize" aria-label="Size" hidden></select>
+    <button id="photoBtn" type="button" class="ghost" hidden title="Attach a PNG or JPEG photo to change it, instead of making a picture from nothing">Attach photo</button>
+    <input id="photo" type="file" accept="image/png,image/jpeg" hidden>
+    <label for="mstrength" class="sr">How much to change the photo</label>
+    <select id="mstrength" aria-label="How much to change the photo" hidden>
+      <option value="0.4">Keep most of the photo</option>
+      <option value="0.6" selected>Balanced</option>
+      <option value="0.8">Change a lot</option>
+    </select>
+    <button id="picBtn" type="button" class="ghost" hidden title="Attach a picture (an invoice, a cheque, a label, a screenshot) and ask about it. It is read on this PC only.">Picture</button>
+    <input id="picfile" type="file" accept="image/png,image/jpeg,image/webp" hidden>
+    <button id="mic" type="button" class="ghost" hidden title="Speak your question. It is written out on this PC; nothing is sent anywhere.">Speak</button>
+    <button id="audioBtn" type="button" class="ghost" hidden title="Write out a sound recording (a meeting, a voice note) on this PC">Recording</button>
+    <input id="audiofile" type="file" accept="audio/*,video/mp4,video/webm" hidden>
+    <button id="files" type="button" class="ghost toggle" aria-pressed="false" title="Answer from your own indexed documents. Only the model on this PC is used; nothing is sent to a cloud provider.">Files: off</button>
+    <button id="research" type="button" class="ghost toggle" aria-pressed="false" title="Search the live web for this question and answer from the pages found, with source links">Research: off</button>
+    <button id="ask3" type="button" class="ghost" title="Send this question to three free cloud models from different providers, then merge their answers and list where they disagreed. Slower than Send, and uses four requests.">Ask three</button>
+    <button id="tonight" type="button" class="ghost" title="Do not answer now: queue this as a job for Night Shift, which works through the queue later and saves each answer as a Word file.">Tonight</button>
+    <button id="send" type="submit">Send</button>
+    <button id="stop" type="button" class="ghost" hidden>Stop</button>
+  </form>
+  <footer>Runs on this PC only. Chats are saved in D:\setup\aihubpro\data\core\chats and nowhere else. With Research on, your question is also sent to the web search service. With Files on, your documents are read on this PC only. Speech, recordings and pictures are processed on this PC only. Ask three, and Night Shift jobs marked "team", send your question to several free cloud models.</footer>
+</div>
+<script src="/ui/app.js"></script>
+</body>
+</html>
